@@ -15,5 +15,8 @@ HTML5, CSS3 (Flexbox, Grid, responsive layout), JavaScript ES6, localStorage
 ## Run
 Open `index.html` in a browser.
 
+## Tests
+Automated UI tests for this app (Python, Playwright, pytest): [hospital-management-system-tests](https://github.com/AhmedAbdelghany430/hospital-management-system-tests)
+
 ## Roadmap
 Rebuild with React and add a backend.
